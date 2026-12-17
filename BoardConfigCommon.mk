@@ -16,7 +16,7 @@
 # inherit from common msm8226
 -include device/samsung/msm8226-common/BoardConfigCommon.mk
 
-COMMON_PATH := device/samsung/milletwifi-common
+COMMON_PATH := device/samsung/millet3g-common
 
 TARGET_SPECIFIC_HEADER_PATH := $(COMMON_PATH)/include
 
@@ -38,7 +38,7 @@ TARGET_BOOTLOADER_BOARD_NAME := MSM8226
 BLOCK_BASED_OTA := true
 
 # Build Fingerprint
-BUILD_FINGERPRINT := samsung/milletwifixx/milletwifi:5.1.1/LMY47X/T330XXS1BSB1:user/release-keys
+BUILD_FINGERPRINT := samsung/millet3gxx/millet3g:5.1.1/LMY47X/T331XXS1BSA2:user/release-keys
 
 # Charger
 BOARD_NO_CHARGER_LED := true
@@ -92,6 +92,7 @@ TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 
 # Radio
 BOARD_PROVIDES_LIBRIL := true
+TARGET_RIL_VARIANT := caf
 
 # Recovery
 BOARD_CUSTOM_RECOVERY_KEYMAPPING := ../../$(COMMON_PATH)/recovery/recovery_keys.c
@@ -114,4 +115,4 @@ TARGET_LD_SHIM_LIBS += \
     /system/vendor/lib/libmmcamera_sr130pc20.so|libshim_sr130pc20.so
 
 # inherit from the proprietary version
-include vendor/samsung/milletwifi-common/BoardConfigVendor.mk
+include vendor/samsung/millet3g-common/BoardConfigVendor.mk

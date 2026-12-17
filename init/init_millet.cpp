@@ -41,16 +41,16 @@ void vendor_load_properties()
 {
     std::string bootloader = GetProperty("ro.bootloader", "");
 
-    if (bootloader.find("T330XX") == 0) {
-        /* milletwifixx */
-        property_override("ro.build.description", "milletwifixx-user 5.1.1 LMY47X T330XXS1BSB1 release-keys");
-        set_ro_product_prop("device", "milletwifi");
-        set_ro_build_prop("fingerprint", "samsung/milletwifixx/milletwifi:5.1.1/LMY47X/T330XXS1BSB1:user/release-keys");
-        set_ro_product_prop("model", "SM-T330");
-        set_ro_product_prop("name", "milletwifi");
-        wifi_properties("wifi-only", "1");
+    if (bootloader.find("T331XX") == 0) {
+        /* millet3g */
+        property_override("ro.build.description", "millet3gxx-user 5.1.1 LMY47X T331XXS1BSA2 release-keys");
+        set_ro_product_prop("device", "millet3g");
+        set_ro_build_prop("fingerprint", "samsung/millet3gxx/millet3g:5.1.1/LMY47X/T331XXS1BSA2:user/release-keys");
+        set_ro_product_prop("model", "SM-T331");
+        set_ro_product_prop("name", "millet3g");
+        gsm_properties("3", "0");
     } else {
-        wifi_properties("wifi-only", "1");
+        gsm_properties("3", "0");
     }
 
     std::string device = GetProperty("ro.product.device", "");
