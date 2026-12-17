@@ -7,7 +7,7 @@
 
 ## How to contribute
 
-Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_device_samsung_millet3g-common`), targeting `evox-10`.
+Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_device_samsung_millet3g-common`), targeting the relevant branch (`main` by default, or a ROM port branch).
 
 ## Change guidelines
 
@@ -31,7 +31,7 @@ Follow the existing history: short imperative subjects such as `fstab: reserve m
 
 ## كيفية المساهمة
 
-قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_device_samsung_millet3g-common`) مستهدفًا فرع `evox-10`.
+قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_device_samsung_millet3g-common`) مستهدفًا الفرع المناسب (`main` افتراضيًا، أو فرع بورت روم).
 
 ## إرشادات التغيير
 
